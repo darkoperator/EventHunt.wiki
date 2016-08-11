@@ -13,10 +13,25 @@ Retrieve from a local or remote host Logon Events.
 
 LogonID
 
-EventType:
+* Mandatory: false
+* Type: String
 
-* UserInitiated
-* Successful
+ComputerName
+
+* Mandatory: false
+* Type: String
+
+Credential
+
+* Mandatory: false
+* Type: PSCredential
+
+EventType:
+* Mandatory: true
+* Type: String
+* Validation Set:
+** UserInitiated
+** Successful
 
 LogonType:
 * Interactive
