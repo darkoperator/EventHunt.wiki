@@ -27,16 +27,20 @@ Credential
 * Type: PSCredential
 
 EventType:
+
     * Mandatory: true
     * Type: String
     * Validation Set:
+
         *UserInitiated
         *Successful
 
 LogonType:
+
     * Mandatory: true
     * Type: String
     * Validation Set:
+
         * Interactive
         * Network
         * Batch
