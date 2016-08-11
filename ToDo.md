@@ -13,18 +13,18 @@ Retrieve from a local or remote host Logon Events.
 
 LogonID
 
-* Mandatory: false
-* Type: String
+    * Mandatory: false
+    * Type: String
 
 ComputerName
 
-* Mandatory: false
-* Type: String
+    * Mandatory: false
+    * Type: String
 
 Credential
 
-* Mandatory: false
-* Type: PSCredential
+    * Mandatory: false
+    * Type: PSCredential
 
 EventType:
 
@@ -32,8 +32,8 @@ EventType:
     * Type: String
     * Validation Set:
 
-        *UserInitiated
-        *Successful
+        - UserInitiated
+        - Successful
 
 LogonType:
 
@@ -41,13 +41,13 @@ LogonType:
     * Type: String
     * Validation Set:
 
-        * Interactive
-        * Network
-        * Batch
-        * Service
-        * Unlock
-        * ClearText
-        * RDP
-        * Cached
+        - Interactive
+        - Network
+        - Batch
+        - Service
+        - Unlock
+        - ClearText
+        - RDP
+        - Cached
 
 
