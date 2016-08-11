@@ -27,21 +27,23 @@ Credential
 * Type: PSCredential
 
 EventType:
-* Mandatory: true
-* Type: String
-* Validation Set:
-
-** UserInitiated
-** Successful
+    * Mandatory: true
+    * Type: String
+    * Validation Set:
+        *UserInitiated
+        *Successful
 
 LogonType:
-* Interactive
-* Network
-* Batch
-* Service
-* Unlock
-* ClearText
-* RDP
-* Cached
+    * Mandatory: true
+    * Type: String
+    * Validation Set:
+        * Interactive
+        * Network
+        * Batch
+        * Service
+        * Unlock
+        * ClearText
+        * RDP
+        * Cached
 
 
