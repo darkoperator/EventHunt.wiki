@@ -11,6 +11,8 @@ Retrieve from a local or remote host Logon Events.
 
 **Parameters:**
 
+LogonID
+
 EventType:
 
 * UserInitiated
