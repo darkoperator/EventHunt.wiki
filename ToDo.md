@@ -1,11 +1,13 @@
 To do list of functions to create.
 
 
-Name: 
+**Name: **
 Get-EvtSuccessfulLogon
-Synopsis: 
+
+**Synopsis: **
 Retrieve from a local or remote host Logon Events.
-Parameters:
+
+**Parameters:**
 EventType:
 * UserInitiated
 * Successful
